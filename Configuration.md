@@ -1,5 +1,5 @@
 
-# Environment
+### Environment
  
 The `/server/config/environment.js` file provides values for the current environment (development, production or test). Many of the actual
 values are defined in the credentials file.  Important values defined directly inside `enviroment.js` are:
