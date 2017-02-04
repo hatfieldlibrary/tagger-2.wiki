@@ -1,0 +1,75 @@
+
+# Environment
+ 
+The `/server/config/environment.js` file provides values for the current environment (development, production or test). Many of the actual
+values are defined in the credentials file.  Important values defined directly inside `enviroment.js` are:
+ 
+ * The server port.
+ * The mysql host and port.
+ * The server dialect (mysql or mariadb)
+ * Paths to executables (e.g. convert and identify) and working directories (e.g. the image directory)
+ * Whether to require OAUTH2 authentication 
+ * Whether to force sync the database on startup (this will true for testing only!)
+ 
+   
+Here's an example development configuration:
+
+```javascript
+  development: {
+    app: {
+      name: 'tagger'
+    },
+    uid: credentials.develuid,
+    gid: credentials.develgid,
+    port: 3333,
+    mysql: {
+      db: 'acomtags_development',
+      user: credentials.develdbuser,
+      password: credentials.develdbpassword,
+      host: 'localhost',
+      port: 3306,
+      dialect: 'mysql'
+    },
+    sync: {force: false},
+    useAuth: false,
+    convert: '/usr/local/bin/convert',
+    identify: '/usr/local/bin/identify',
+    taggerImageDir: '/usr/local/taggerImages',
+    googleClientId: credentials.googleClientId,
+    googleClientSecret: credentials.googleClientSecret,
+    googleCallback: credentials.googleCallback,
+    externalHostA: credentials.externalHostA,
+    externalHostB: '', // not in use
+    nodeEnv: env
+  }  
+```
+ 
+### Credentials
+ 
+You will need to provide a `config/credentials.js` file.  Sample:
+ 
+```javascript
+ 'use strict';
+  
+  var credentials = { 
+    develuid: <your system uid>,
+    develgid: <your system gid>,
+    develdbuser: <development database user name>,
+    develdbpassword: <development database password>,
+    googleClientId: <google oauth client id>,
+    googleClientSecret: <google oauth client secret>,
+    googleCallback: <path to google oauth callback>,
+    uid: <node uid>,
+    gid: <node gid>,
+    user: <production database user>,
+    password: <production database password>,
+    productiondbhost: <production database host>,
+    externalHostA: {  // This is optional path to external host.
+        host: <external host name>,
+        port: <external host port>,
+        path: <external host api query path>
+      }
+  };
+ 
+ module.exports = credentials;
+```
