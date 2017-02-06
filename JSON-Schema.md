@@ -678,6 +678,90 @@
 }
 </pre>
 
+### Collections by Subject
+
+<pre>
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer"
+      },
+      "createdAt": {
+        "type": "string"
+      },
+      "updatedAt": {
+        "type": "string"
+      },
+      "TagId": {
+        "type": "integer"
+      },
+      "CollectionId": {
+        "type": "integer"
+      },
+      "name": {
+        "type": "string"
+      },
+      "url": {
+        "type": "null"
+      },
+      "title": {
+        "type": "string"
+      },
+      "image": {
+        "type": "string"
+      },
+      "browseType": {
+        "type": "string"
+      },
+      "description": {
+        "type": "null"
+      },
+      "dates": {
+        "type": "null"
+      },
+      "items": {
+        "type": "null"
+      },
+      "ctype": {
+        "type": "string"
+      },
+      "repoType": {
+        "type": "string"
+      },
+      "restricted": {
+        "type": "integer"
+      },
+      "published": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "TagId",
+      "CollectionId",
+      "name",
+      "url",
+      "title",
+      "image",
+      "browseType",
+      "description",
+      "dates",
+      "items",
+      "ctype",
+      "repoType",
+      "restricted",
+      "published"
+    ]
+  }
+}
+</pre>
+
 ### Collections by Category (Collection Group)
 
 <pre>
