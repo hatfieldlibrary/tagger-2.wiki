@@ -1,5 +1,9 @@
 ## Collections
 
+Several of the collection fields are subject to change.
+
+---
+
 **title** -- Name of Collection
 
 **description** -- Description of Collection
