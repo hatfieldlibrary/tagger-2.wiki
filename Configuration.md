@@ -15,6 +15,8 @@ values are defined in the credentials file.  Important values defined directly i
 Here's an example development configuration:
 
 ```javascript
+  config = {
+
   development: {
     app: {
       name: 'tagger'
@@ -28,8 +30,10 @@ Here's an example development configuration:
       password: credentials.develdbpassword,
       host: 'localhost',
       port: 3306,
-      dialect: 'mysql'
+      dialect: 'mariadb'
     },
+    logLevel: 'debug',
+    dbLog: console.log,
     sync: {force: false},
     useAuth: false,
     convert: '/usr/local/bin/convert',
@@ -37,11 +41,11 @@ Here's an example development configuration:
     taggerImageDir: '/usr/local/taggerImages',
     googleClientId: credentials.googleClientId,
     googleClientSecret: credentials.googleClientSecret,
-    googleCallback: credentials.googleCallback,
+    googleCallback: 'http://localhost:3000/auth/google/callback',
     externalHostA: credentials.externalHostA,
     externalHostB: '', // not in use
     nodeEnv: env
-  }  
+  } ...
 ```
  
 ### Credentials
