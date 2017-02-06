@@ -460,3 +460,131 @@
   ]
 }
 </pre>
+
+### All Collections
+
+<pre>
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "getCollectionObject": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "null"
+          },
+          "browseType": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "null"
+          },
+          "dates": {
+            "type": "null"
+          },
+          "items": {
+            "type": "null"
+          },
+          "ctype": {
+            "type": "string"
+          },
+          "repoType": {
+            "type": "string"
+          },
+          "restricted": {
+            "type": "boolean"
+          },
+          "published": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "browseType",
+          "image",
+          "desc",
+          "dates",
+          "items",
+          "ctype",
+          "repoType",
+          "restricted",
+          "published"
+        ]
+      },
+      "id": {
+        "type": "integer"
+      },
+      "title": {
+        "type": "string"
+      },
+      "image": {
+        "type": "string"
+      },
+      "url": {
+        "type": "null"
+      },
+      "browseType": {
+        "type": "string"
+      },
+      "description": {
+        "type": "null"
+      },
+      "dates": {
+        "type": "null"
+      },
+      "items": {
+        "type": "null"
+      },
+      "ctype": {
+        "type": "string"
+      },
+      "repoType": {
+        "type": "string"
+      },
+      "restricted": {
+        "type": "boolean"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "createdAt": {
+        "type": "string"
+      },
+      "updatedAt": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "getCollectionObject",
+      "id",
+      "title",
+      "image",
+      "url",
+      "browseType",
+      "description",
+      "dates",
+      "items",
+      "ctype",
+      "repoType",
+      "restricted",
+      "published",
+      "createdAt",
+      "updatedAt"
+    ]
+  }
+}
+</pre>
