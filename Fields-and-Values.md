@@ -1,5 +1,6 @@
 ## Collections
 
+---
 Several of the collection fields are subject to change.
 
 ---
