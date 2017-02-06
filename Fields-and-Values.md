@@ -30,7 +30,7 @@ Several collection fields are subject to change.
 
 **ctype** -- Currently used to distinguish between digital collections ('dig'), single items ('itm'), and EAD ('aid')
 
-**URL** -- The URL is the link used in the Browse option.
+**url** -- The URL is the link used in the Browse option.
 
 **restricted** -- Indicates whether or not the collection is restricted (true/false).
 
