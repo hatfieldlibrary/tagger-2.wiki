@@ -2,6 +2,8 @@
 
 [Public API](https://github.com/hatfieldlibrary/tagger-2/wiki/Public-API)
 
+[Configuration](https://github.com/hatfieldlibrary/tagger-2/wiki/Configuration)
+
 Tagger implements a specific approach to publishing information about the digital artifacts produced by a community or organization.
 
 In this approach, artifacts are assigned to general Areas. These Areas can be topical or administrative (e.g. student research or University Archives). Areas are in turn given one or more Collection Groups (e.g. Northwest Art Collection) that are the specific home of digital artifacts and sub-collections.
