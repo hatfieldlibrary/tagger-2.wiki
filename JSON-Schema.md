@@ -67,6 +67,90 @@
 
 </pre>
 
+### Types for Collection
+
+<pre>
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer"
+      },
+      "createdAt": {
+        "type": "string"
+      },
+      "updatedAt": {
+        "type": "string"
+      },
+      "ItemContentId": {
+        "type": "integer"
+      },
+      "CollectionId": {
+        "type": "integer"
+      },
+      "ItemContent": {
+        "type": "object",
+        "properties": {
+          "getContentObject": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              },
+              "icon": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "icon"
+            ]
+          },
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "icon": {
+            "type": "null"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "getContentObject",
+          "id",
+          "name",
+          "icon",
+          "createdAt",
+          "updatedAt"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "ItemContentId",
+      "CollectionId",
+      "ItemContent"
+    ]
+  }
+}
+</pre>
+
 ### Collections in Area
 
 <pre>
