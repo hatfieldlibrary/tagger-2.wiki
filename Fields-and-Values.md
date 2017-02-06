@@ -1,7 +1,7 @@
 ## Collections
 
 ---
-Several of the collection fields are subject to change.
+Several collection fields are subject to change.
 
 ---
 
@@ -24,6 +24,20 @@ Several of the collection fields are subject to change.
 **dates** -- The date for an item or the date range for items in a collection.
 
 **image** -- The image to display with the collection.
+
+---
+
+##Collection Group (Category)
+
+**title** -- The name of the Collection Group.
+
+**linkLabel** -- The label used in the link to the Collection Group.
+
+**url** -- The Collection Group URL.
+
+**secondaryUrl** -- A second URL to use with the Collection Group
+
+**description** -- Collection Group description.
 
 
 
