@@ -678,7 +678,7 @@
 }
 </pre>
 
-Collections by Category (Collection Group)
+### Collections by Category (Collection Group)
 
 <pre>
 
