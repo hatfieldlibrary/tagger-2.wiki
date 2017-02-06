@@ -52,6 +52,8 @@ Here's an example development configuration:
  
 You will need to provide a `credentials.js` file. For development, the place this file in 
 your home directory in the following subdirectory `etc/tagger`. In production, place the file in the root `/etc` directory, inside a tagger subdirectory, e.g. `/etc/tagger/credentials.js`.  If you need to modify the file location, see see `config/require-paths.js`.
+
+Here's a sample config file.  Also see the sample configuration file in the project at `server/credentials/credentials.sample.js`.
  
 ```javascript
  'use strict';
