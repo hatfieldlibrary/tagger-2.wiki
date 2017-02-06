@@ -1,1 +1,24 @@
-test
+## Collections
+
+title -- Name of Collection
+
+description -- Description of Collection
+
+repoType -- Currently used to distinguish whether to offer Search & Browse options ('DEFAULT'), Search ('SEARCH') or Browse only ('BROWSE').
+
+browseType -- Currently used to indicate whether the Browse option should be a link ('link') or a select option ('opts').
+
+ctype -- Currently used to distinguish between digital collections ('dig'), single items ('itm'), and EAD ('aid')
+
+URL -- The URL is the link used in the Browse option.
+
+restricted -- Indicates whether or not the collection is restricted (true/false).
+
+published -- Indicates whether or not the collection should be publicly visible or hidden (true/false).
+
+dates -- The date for an item or the date range for items in a collection.
+
+image -- The image to display with the collection.
+
+
+
