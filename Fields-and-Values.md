@@ -1,16 +1,16 @@
 ## Area
 
-title -- The name of the Area.
+**title** -- The name of the Area.
 
-linkLabel -- The text used in links to the Area.
+**linkLabel** -- The text used in links to the Area.
 
-url -- The URL or the Area.
+**url** -- The URL or the Area.
 
-secondaryUrl -- A second URL to use for the Area.
+**secondaryUrl** -- A second URL to use for the Area.
 
-description -- Description of the Area.
+**description** -- Description of the Area.
 
-position -- The position of the Area in the list (alternative to alphabetic order).
+**position** -- The position of the Area in the list (alternative to alphabetic order).
 
 ---
 
