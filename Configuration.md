@@ -1,8 +1,7 @@
 
 ### Environment
  
-The `/server/config/environment.js` file provides values for the current environment (development, production or test). Many of the actual
-values are defined in the credentials file.  Important values defined directly inside `enviroment.js` are:
+The `/server/config/environment.js` file defines the configuration for the current NODE run-time environment (development, production or test). Many of the values are defined in a credentials file.  Values defined directly inside `enviroment.js` are:
  
  * The server port.
  * The mysql host and port.
