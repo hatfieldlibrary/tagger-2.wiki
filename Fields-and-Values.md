@@ -1,6 +1,21 @@
-## Collections
+## Area
+
+title -- The name of the Area.
+
+linkLabel -- The text used in links to the Area.
+
+url -- The URL or the Area.
+
+secondaryUrl -- A second URL to use for the Area.
+
+description -- Description of the Area.
+
+position -- The position of the Area in the list (alternative to alphabetic order).
 
 ---
+
+## Collections
+
 Several collection fields are subject to change.
 
 ---
@@ -39,5 +54,16 @@ Several collection fields are subject to change.
 
 **description** -- Collection Group description.
 
+---
 
+##Subject Tag
 
+**name** -- The name of the Subject Tag.
+
+**url** -- Unused URL attribute.
+
+## Content Type
+
+**name** -- The name of the Content Type.
+
+**icon** -- The icon to use with the Content Type.
