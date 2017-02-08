@@ -11,40 +11,42 @@ The `/server/config/environment.js` file defines the configuration for the curre
  * Whether to force sync the database on startup (this will true for testing only!)
  
    
-Here's an example development configuration:
+Here's an example configuration for the production run time:
 
 ```javascript
-  config = {
-
-  development: {
+  production: {
     app: {
       name: 'tagger'
     },
-    uid: credentials.develuid,
-    gid: credentials.develgid,
-    port: 3333,
+    credentialsPath: '',
+    logLevel: 'info',
+    dbLog: false,
+    sync: {force: false},
+    useAuth: true,
+    uid: credentials.uid,
+    gid: credentials.gid,
+    port: 3000,
+    redisPort: credentials.redisPort,
     mysql: {
-      db: 'acomtags_development',
-      user: credentials.develdbuser,
-      password: credentials.develdbpassword,
-      host: 'localhost',
+      db: 'acomtags',
+      user: credentials.user,
+      password: credentials.password,
+      host: credentials.productiondbhost,
       port: 3306,
       dialect: 'mariadb'
     },
-    logLevel: 'debug',
-    dbLog: console.log,
-    sync: {force: false},
-    useAuth: false,
-    convert: '/usr/local/bin/convert',
-    identify: '/usr/local/bin/identify',
-    taggerImageDir: '/usr/local/taggerImages',
+    convert: '/usr/bin/convert',
+    identify: '/usr/bin/identify',
+    taggerImageDir: '/var/taggerImages',
+    adminPath: '/views',
+    domain: credentials.domain,
     googleClientId: credentials.googleClientId,
     googleClientSecret: credentials.googleClientSecret,
-    googleCallback: 'http://localhost:3000/auth/google/callback',
+    googleCallback: credentials.googleCallback,
     externalHostA: credentials.externalHostA,
     externalHostB: '', // not in use
     nodeEnv: env
-  } ...
+  }
 ```
  
 ### Credentials
@@ -56,26 +58,30 @@ Here's a sample config file.  Also see the sample configuration file in the proj
  
 ```javascript
  'use strict';
-  
-  var credentials = { 
-    develuid: <your system uid>,
-    develgid: <your system gid>,
-    develdbuser: <development database user name>,
-    develdbpassword: <development database password>,
-    googleClientId: <google oauth client id>,
-    googleClientSecret: <google oauth client secret>,
-    googleCallback: <path to google oauth callback>,
-    uid: <node uid>,
-    gid: <node gid>,
-    user: <production database user>,
-    password: <production database password>,
-    productiondbhost: <production database host>,
-    externalHostA: {  // This is optional path to external host.
-        host: <external host name>,
-        port: <external host port>,
-        path: <external host api query path>
-      }
-  };
- 
- module.exports = credentials;
+
+var credentials = {
+
+  develuid: '<your local system uid>',
+  develgid: '<your local system gid>',
+  develdbuser: '<development database user name>',
+  develdbpassword: '<development database password>',
+  googleClientId: '<google oauth client id>',
+  googleClientSecret: '<google oauth client secret>',
+  googleCallback: '<google oauth callback>',
+  uid: '<node uid on production system>',
+  gid: '<node gid on production system>',
+  user: '<production database user>',
+  password: '<production database password>',
+  productiondbhost: '<production database host>',
+  domain: '<email domain used for authentication>',
+  redisPort: '<the redis port number>',
+  externalHostA: {  // This is the browse-by-year API for exist collections. Disappearing soon.
+    host: '<external host name>',
+    port: '<external host port>',
+    path: '<external host api query path>'
+  }
+
+};
+
+module.exports = credentials;
 ```
