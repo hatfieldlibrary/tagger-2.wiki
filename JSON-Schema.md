@@ -702,7 +702,7 @@
         "type": "string"
       },
       "url": {
-        "type": "null"
+        "type": "string"
       },
       "title": {
         "type": "string"
@@ -714,7 +714,7 @@
         "type": "string"
       },
       "description": {
-        "type": "null"
+        "type": "string"
       },
       "dates": {
         "type": "null"
