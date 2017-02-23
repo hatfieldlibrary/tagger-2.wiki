@@ -180,10 +180,10 @@
         "type": "string"
       },
       "dates": {
-        "type": "string"
+        "type": "null"
       },
       "items": {
-        "type": "string"
+        "type": "null"
       },
       "ctype": {
         "type": "string"
