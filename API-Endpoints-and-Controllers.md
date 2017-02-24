@@ -13,6 +13,19 @@ _Route:_ **/rest/areas**
 
 _Controller:_ **list**
 
+##Subjects##
+
+Retrieve list of subjects in an area.
+
+_Method:_ **GET**
+
+_Params:_ **id** -- the area id
+
+_Route:_ **/rest/subjects/byArea/:id**
+
+_Controller:_ **subjectsByArea**
+
+
 ## Collections##
 
 Retrieve the tags associated with a single collection.
