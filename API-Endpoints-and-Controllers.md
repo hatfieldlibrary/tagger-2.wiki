@@ -2,6 +2,19 @@
 
 ---
 
+## Areas ##
+**list**
+
+Retrieves list of areas.
+
+_Method:_ **GET**
+
+_Params:_ none
+
+_Route:_ **/rest/areas**
+
+## Collections##
+
 **tagsForCollection**
 
 Retrieves the tags associated with a single collection.
