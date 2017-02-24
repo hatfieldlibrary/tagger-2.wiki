@@ -7,7 +7,7 @@ Retrieve list of areas.
 
 _Method:_ **GET**
 
-_Params:_ none
+_Params:_ **none**
 
 _Route:_ **/rest/areas**
 
@@ -24,6 +24,7 @@ _Params:_ **collid** -- The collection ID.
 _Route:_ **/rest/collection/tags/:collId**
 
 _Controller:_ **tagsForCollection**
+
 ---
 
 **typesForCollection** 
