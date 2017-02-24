@@ -7,7 +7,7 @@ Retrieve list of areas.
 
 _Method:_ **GET**
 
-_Params:_ **none**
+_Params:_ no parameters
 
 _Route:_ **/rest/areas**
 
