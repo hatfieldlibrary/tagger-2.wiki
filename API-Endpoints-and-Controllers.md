@@ -5,13 +5,13 @@
 ## Areas ##
 Retrieves list of areas.
 
-_Controller_ **list**
-
 _Method:_ **GET**
 
 _Params:_ none
 
 _Route:_ **/rest/areas**
+
+_Controller:_ **list**
 
 ## Collections##
 
