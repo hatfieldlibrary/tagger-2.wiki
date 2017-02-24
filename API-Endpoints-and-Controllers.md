@@ -15,8 +15,6 @@ _Controller:_ **list**
 
 ## Collections##
 
-**tagsForCollection**
-
 Retrieves the tags associated with a single collection.
 
 _Method:_ **GET**
@@ -25,6 +23,7 @@ _Params:_ **collid** -- The collection ID.
 
 _Route:_ **/rest/collection/tags/:collId**
 
+_Controller:_ **tagsForCollection**
 ---
 
 **typesForCollection** 
