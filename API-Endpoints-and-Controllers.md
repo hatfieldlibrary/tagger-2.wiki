@@ -3,9 +3,9 @@
 ---
 
 ## Areas ##
-**list**
-
 Retrieves list of areas.
+
+_Controller_ **list**
 
 _Method:_ **GET**
 
