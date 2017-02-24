@@ -17,10 +17,10 @@
             "type": "string"
           },
           "url": {
-            "type": "null"
+            "type": "string"
           },
           "searchUrl": {
-            "type": "null"
+            "type": "string"
           },
           "desc": {
             "type": "string"
@@ -41,13 +41,13 @@
         "type": "string"
       },
       "linkLabel": {
-        "type": "null"
+        "type": "string"
       },
       "url": {
-        "type": "null"
+        "type": "string"
       },
       "searchUrl": {
-        "type": "null"
+        "type": "string"
       },
       "description": {
         "type": "string"
@@ -103,7 +103,7 @@
                 "type": "string"
               },
               "url": {
-                "type": "null"
+                "type": "string"
               }
             },
             "required": [
@@ -119,7 +119,7 @@
             "type": "string"
           },
           "url": {
-            "type": "null"
+            "type": "string"
           },
           "createdAt": {
             "type": "string"
@@ -184,7 +184,7 @@
                 "type": "string"
               },
               "icon": {
-                "type": "null"
+                "type": "string"
               }
             },
             "required": [
@@ -200,7 +200,7 @@
             "type": "string"
           },
           "icon": {
-            "type": "null"
+            "type": "string"
           },
           "createdAt": {
             "type": "string"
