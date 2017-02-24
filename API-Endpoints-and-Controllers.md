@@ -3,7 +3,7 @@
 ---
 
 ## Areas ##
-Retrieves list of areas.
+Retrieve list of areas.
 
 _Method:_ **GET**
 
@@ -15,7 +15,7 @@ _Controller:_ **list**
 
 ## Collections##
 
-Retrieves the tags associated with a single collection.
+Retrieve the tags associated with a single collection.
 
 _Method:_ **GET**
 
