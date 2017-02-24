@@ -1045,7 +1045,7 @@
             "type": "string"
           },
           "url": {
-            "type": "null"
+            "type": "string"
           },
           "createdAt": {
             "type": "string"
