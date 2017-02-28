@@ -3,6 +3,19 @@
 ---
 
 ## Areas ##
+
+Area list with collection counts.
+
+_Method:_ **GET**
+
+_Params:_ no parameters
+
+_Route:_ **/rest/area/collections**
+
+_Controller:_ **list**
+
+---
+
 Retrieve list of areas.
 
 _Method:_ **GET**
