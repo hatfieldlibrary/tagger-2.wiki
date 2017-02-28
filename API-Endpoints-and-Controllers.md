@@ -13,6 +13,8 @@ _Route:_ **/rest/areas**
 
 _Controller:_ **list**
 
+---
+
 Retrieve area by Id.
 
 _Method:_ **GET**
