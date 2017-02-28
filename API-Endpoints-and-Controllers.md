@@ -12,7 +12,7 @@ _Params:_ no parameters
 
 _Route:_ **/rest/area/collections**
 
-_Controller:_ **list**
+_Controller:_ **listAreasWithCount**
 
 ---
 
