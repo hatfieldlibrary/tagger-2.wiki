@@ -1,4 +1,4 @@
-[Area Schema](https://github.com/hatfieldlibrary/tagger-2/wiki/Area-Schema)
+[Areas Schema](https://github.com/hatfieldlibrary/tagger-2/wiki/Area-Schema)
 
 [Tags Schema](https://github.com/hatfieldlibrary/tagger-2/wiki/Tags-Schema)
 
