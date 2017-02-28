@@ -1,3 +1,30 @@
+###Area List with Collection Count###
+<pre>
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "count(*)": {
+        "type": "integer"
+      },
+      "title": {
+        "type": "string"
+      },
+      "id": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "count(*)",
+      "title",
+      "id"
+    ]
+  }
+}
+</pre>
+
 ###All Areas###
 
 <pre>
