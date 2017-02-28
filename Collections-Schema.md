@@ -111,10 +111,10 @@
         "type": "string"
       },
       "dates": {
-        "type": "null"
+        "type": "string"
       },
       "items": {
-        "type": "null"
+        "type": "string"
       },
       "ctype": {
         "type": "string"
@@ -321,13 +321,13 @@
                   "type": "string"
                 },
                 "url": {
-                  "type": "null"
+                  "type": "string"
                 },
                 "secondaryUrl": {
-                  "type": "null"
+                  "type": "string"
                 },
                 "desc": {
-                  "type": "null"
+                  "type": "string"
                 }
               },
               "required": [
@@ -348,13 +348,13 @@
               "type": "null"
             },
             "url": {
-              "type": "null"
+              "type": "string"
             },
             "secondaryUrl": {
-              "type": "null"
+              "type": "string"
             },
             "description": {
-              "type": "null"
+              "type": "string"
             },
             "areaId": {
               "type": "string"
@@ -422,7 +422,7 @@
                     "type": "string"
                   },
                   "icon": {
-                    "type": "null"
+                    "type": "string"
                   }
                 },
                 "required": [
@@ -438,7 +438,7 @@
                 "type": "string"
               },
               "icon": {
-                "type": "null"
+                "type": "string"
               },
               "createdAt": {
                 "type": "string"
@@ -495,7 +495,7 @@
             "type": "string"
           },
           "url": {
-            "type": "null"
+            "type": "string"
           },
           "browseType": {
             "type": "string"
@@ -504,13 +504,13 @@
             "type": "string"
           },
           "desc": {
-            "type": "null"
+            "type": "string"
           },
           "dates": {
-            "type": "null"
+            "type": "string"
           },
           "items": {
-            "type": "null"
+            "type": "string"
           },
           "ctype": {
             "type": "string"
@@ -550,19 +550,19 @@
         "type": "string"
       },
       "url": {
-        "type": "null"
+        "type": "string"
       },
       "browseType": {
         "type": "string"
       },
       "description": {
-        "type": "null"
+        "type": "string"
       },
       "dates": {
-        "type": "null"
+        "type": "string"
       },
       "items": {
-        "type": "null"
+        "type": "string"
       },
       "ctype": {
         "type": "string"
@@ -648,10 +648,10 @@
         "type": "string"
       },
       "dates": {
-        "type": "null"
+        "type": "string"
       },
       "items": {
-        "type": "null"
+        "type": "string"
       },
       "ctype": {
         "type": "string"
@@ -721,7 +721,7 @@
         "type": "string"
       },
       "url": {
-        "type": "null"
+        "type": "string"
       },
       "title": {
         "type": "string"
@@ -733,13 +733,13 @@
         "type": "string"
       },
       "description": {
-        "type": "null"
+        "type": "string"
       },
       "dates": {
-        "type": "null"
+        "type": "string"
       },
       "items": {
-        "type": "null"
+        "type": "string"
       },
       "ctype": {
         "type": "string"
