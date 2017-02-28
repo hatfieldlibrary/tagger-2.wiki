@@ -95,10 +95,10 @@
           "type": "string"
         },
         "url": {
-          "type": "null"
+          "type": "string"
         },
         "searchUrl": {
-          "type": "null"
+          "type": "string"
         },
         "desc": {
           "type": "string"
@@ -119,13 +119,13 @@
       "type": "string"
     },
     "linkLabel": {
-      "type": "null"
+      "type": "string"
     },
     "url": {
-      "type": "null"
+      "type": "string"
     },
     "searchUrl": {
-      "type": "null"
+      "type": "string"
     },
     "description": {
       "type": "string"
