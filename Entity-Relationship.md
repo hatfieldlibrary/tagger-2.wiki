@@ -1,1 +1,1 @@
-![Entity Relationship Diagram](https://github.com/hatfieldlibrary/tagger-2/blob/feature/AC-892/server/common/thumbs/docs/Tagger-er.png)demo
+![Entity Relationship Diagram](https://github.com/hatfieldlibrary/tagger-2/blob/feature/AC-892/server/common/thumbs/docs/Tagger-er.png)
