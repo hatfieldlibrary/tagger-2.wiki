@@ -13,6 +13,16 @@ _Route:_ **/rest/areas**
 
 _Controller:_ **list**
 
+Retrieve area by Id.
+
+_Method:_ **GET**
+
+_Params:_ id -- the area id
+
+_Route:_ **/rest/area/byId/:id**
+
+_Controller:_ **byId**
+
 ##Subjects##
 
 Retrieve list of subjects in an area.
